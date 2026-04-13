@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>GERALD_VALENCIA.EXE</title>
+    <title>Full Stack Web Developer</title>
     
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
     
@@ -18,22 +18,22 @@
         <div class="d-flex align-items-center gap-4">
             <span class="fs-5 fw-bold text-uppercase text-primary-custom me-4 font-headline">GERALD_VALENCIA.EXE</span>
             <nav class="d-none d-md-flex gap-2 font-headline">
-                <a class="nav-link-active px-2 py-1 text-decoration-none fw-bold" href="#about">About</a>
+                <a class="nav-link-active px-2 py-1 text-decoration-none fw-bold" href="#landing">About</a>
                 <a class="nav-link-retro px-2 py-1 text-decoration-none" href="#projects">Projects</a>
                 <a class="nav-link-retro px-2 py-1 text-decoration-none" href="#tools">Tools</a>
                 <a class="nav-link-retro px-2 py-1 text-decoration-none" href="#contact">Contact</a>
             </nav>
         </div>
-        <button class="retro-btn px-3 py-1 fw-bold text-uppercase" style="font-size: 0.75rem;">
+        <button class="retro-btn px-3 py-1 fw-bold text-uppercase small-text">
             DOWNLOAD_CV
         </button>
     </header>
 
     <main class="container flex-grow-1 mt-5 pt-4 mb-5 pb-5">
         
-        <section id="about" class="bg-surface-dim p-1 beveled-out mb-5">
+        <section id="landing" class="bg-surface-dim p-1 beveled-out mb-5">
             <div class="bg-primary-custom text-white px-2 py-1 d-flex justify-content-between align-items-center mb-1">
-                <span class="fw-bold d-flex align-items-center gap-2" style="font-size: 0.875rem;">
+                <span class="fw-bold d-flex align-items-center gap-2 small-font-window">
                     <span class="material-symbols-outlined fs-6">person</span> GERALD_VALENCIA_BIO.TXT
                 </span>
                 <div class="d-flex gap-1">
@@ -48,10 +48,10 @@
                 </div>
                 <div class="d-flex flex-column gap-3">
                     <h1 class="font-headline display-4 fw-bolder text-primary-custom mb-0 lh-1">
-                        GERALD VALENCIA<br/>
-                        <span class="fs-3 text-secondary-custom font-body fw-bold">FULL STACK DEVELOPER</span>
-                    </h1>
-                    <div class="font-body text-on-surface lh-base" style="max-width: 600px;">
+                        GERALD VALENCIA
+                        </h1>
+                    <h3 class="fs-3 text-secondary-custom font-body fw-bold">FULL STACK DEVELOPER</h3>
+                    <div class="font-body text-on-surface lh-base max-w-600">
                         <p class="fs-5 fst-italic border-start border-4 border-primary-custom ps-3 py-1">
                             "Architecting the digital frontier since the dial-up era."
                         </p>
@@ -66,7 +66,7 @@
         <section id="projects" class="mb-5">
             <div class="d-flex align-items-center gap-3 mb-4">
                 <h2 class="font-headline fs-2 fw-bolder text-primary-custom mb-0">MY PROJECTS</h2>
-                <div class="flex-grow-1 bg-surface-dim beveled-in" style="height: 4px;"></div>
+                <div class="flex-grow-1 bg-surface-dim beveled-in h-4px"></div>
             </div>
             
             <div class="row g-4">
@@ -208,7 +208,7 @@
         </section>
 
         <section id="tools" class="bg-surface-container p-4 p-md-5 border-double mb-5">
-            <h2 class="font-headline fs-2 fw-bolder text-secondary-custom text-center text-uppercase mb-5" style="letter-spacing: 0.1em;">My Tools / Systems</h2>
+            <h2 class="font-headline fs-2 fw-bolder text-secondary-custom text-center text-uppercase mb-5 letter-spacing-wide">My Tools / Systems</h2>
             <div class="row g-4">
                 <div class="col-12 col-md-4">
                     <div class="d-flex flex-column gap-3">
@@ -250,39 +250,38 @@
             <div class="col-12 col-lg-6">
                 <div class="bg-surface-dim p-1 beveled-out">
                     <div class="bg-primary-custom text-white px-2 py-1 d-flex justify-content-between align-items-center mb-1">
-                        <span class="fw-bold d-flex align-items-center gap-2" style="font-size: 0.875rem;">
+                        <span class="fw-bold d-flex align-items-center gap-2 small-font-window">
                             <span class="material-symbols-outlined fs-6">mail</span> SEND_MESSAGE.EXE
                         </span>
                         <div class="d-flex gap-1">
                             <div class="window-control">X</div>
                         </div>
                     </div>
-                    <div class="p-4 bg-surface-container-low d-flex flex-column gap-3 beveled-in">
+                    <form class="p-4 bg-surface-container-low d-flex flex-column gap-3 beveled-in">
                         <div class="d-flex flex-column gap-1">
-                            <label class="text-xs fw-bold text-uppercase">From:</label>
-                            <input class="form-control-retro beveled-in px-2 py-1" placeholder="your_email@provider.com" type="text"/>
+                            <label class="text-xs fw-bold text-uppercase" for="emailInput">From:</label>
+                            <input id="emailInput" class="form-control-retro beveled-in px-2 py-1" placeholder="your_email@provider.com" type="email" required/>
                         </div>
                         <div class="d-flex flex-column gap-1">
-                            <label class="text-xs fw-bold text-uppercase">Subject:</label>
-                            <input class="form-control-retro beveled-in px-2 py-1" placeholder="Project Inquiry" type="text"/>
+                            <label class="text-xs fw-bold text-uppercase" for="subjectInput">Subject:</label>
+                            <input id="subjectInput" class="form-control-retro beveled-in px-2 py-1" placeholder="Project Inquiry" type="text" required/>
                         </div>
                         <div class="d-flex flex-column gap-1">
-                            <label class="text-xs fw-bold text-uppercase">Message Body:</label>
-                            <textarea class="form-control-retro beveled-in px-2 py-1" placeholder="Hello Gerald..." rows="4"></textarea>
+                            <label class="text-xs fw-bold text-uppercase" for="messageInput">Message Body:</label>
+                            <textarea id="messageInput" class="form-control-retro beveled-in px-2 py-1" placeholder="Hello Gerald..." rows="4" required></textarea>
                         </div>
                         <div class="d-flex justify-content-end gap-2 pt-2">
-                            <button class="retro-btn px-4 py-1 text-xs fw-bold">SEND</button>
-                            <button class="retro-btn px-4 py-1 text-xs fw-bold">CANCEL</button>
+                            <button type="submit" class="retro-btn px-4 py-1 text-xs fw-bold">SEND</button>
+                            <button type="button" class="retro-btn px-4 py-1 text-xs fw-bold">CANCEL</button>
                         </div>
-                    </div>
+                    </form>
                 </div>
             </div>
             
             <div class="col-12 col-lg-6 d-flex flex-column gap-4">
-                <div class="bg-surface-dim p-1 beveled-out position-relative" style="height: 256px;">
+                <div class="bg-surface-dim p-1 beveled-out position-relative h-256px">
                     <div class="position-absolute top-0 start-0 m-1 bg-primary-custom text-white px-2 py-1 text-xs fw-bold z-1">LOCATION_MAP.MAP</div>
-                    <iframe class="w-100 h-100 object-fit-cover grayscale" alt="Map View" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15456.801158983038!2d120.97022741637782!3d14.41561459039371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397d188325d8cf3%3A0x852b7710509fb321!2sMolino%20VI%2C%20Bacoor%2C%20Cavite!5e0!3m2!1sen!2sph!4v1775636986722!5m2!1sen!2sph" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    
+                    <iframe class="w-100 h-100 object-fit-cover grayscale border-0" alt="Map View" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15456.801158983038!2d120.97022741637782!3d14.41561459039371!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397d188325d8cf3%3A0x852b7710509fb321!2sMolino%20VI%2C%20Bacoor%2C%20Cavite!5e0!3m2!1sen!2sph!4v1775636986722!5m2!1sen!2sph" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
                 <div class="bg-white p-3 beveled-in d-flex flex-column gap-3">
                     <h3 class="fw-bold text-primary-custom border-bottom border-2 border-primary-container pb-1 text-uppercase fs-6 m-0">Contact Directory</h3>

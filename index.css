@@ -277,3 +277,27 @@ body.custom-text {
     color: var(--secondary-custom);
     text-decoration: underline;
 }
+
+.small-text {
+    font-size: 0.75rem;
+}
+
+.small-font-window {
+    font-size: 0.875rem;
+}
+
+.max-w-600 {
+    max-width: 600px;
+}
+
+.h-4px {
+    height: 4px;
+}
+
+.letter-spacing-wide {
+    letter-spacing: 0.1em;
+}
+
+.h-256px {
+    height: 256px;
+}
